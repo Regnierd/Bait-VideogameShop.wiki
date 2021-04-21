@@ -1,3 +1,3 @@
 
 ***
-![DiagramaClases](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1gy8DhExBGiyXJnp0euZTzOSsf2ehWdV1%26export%3Ddownload)
+![DiagramaClases](<img src="https://docs.google.com/drawings/d/e/2PACX-1vQYJ6DgVoBczXgAqaf3uncpdvScMhhO1G-6AzMfkGx8ma2OBSXHLBNRWYX2jgRq4Zf8IMSlK0uRxS42/pub?w=960&amp;h=720">)
