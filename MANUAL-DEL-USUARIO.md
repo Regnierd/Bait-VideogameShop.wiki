@@ -18,7 +18,7 @@ Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplica
 
 La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
-<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
+<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY" style="width: 650px; max-width: 100%; height: auto" title="Imagen Menu Principal" />
 
 - Empleado: Esta opción permite acceder como administrador
 - Cliente: Esta opción permite acceder como Cliente
@@ -28,7 +28,7 @@ La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
 La siguiente pantalla consta del registro del cliente, login si ya dispone de cuenta y acceder sin cuenta. La ultima opciones "Salir" vuelve al menú anterior.
 
-![]()
+![Imagen menu cliente](https://drive.google.com/uc?export=view&id=11u9OHPTsQqDgLev_fQc-r6EAMIHzpKF2)
 
 ### 3.2.1 Registrarse
 
