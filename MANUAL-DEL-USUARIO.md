@@ -106,7 +106,7 @@ En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar productos. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD Productos](https://drive.google.com/uc?export=view&id=1qYbhht-6vRNqW5tNp75ccuHCxfyq8JXM)
+![Imagen menú CRUD Productos](https://drive.google.com/uc?export=view&id=1OEM1V_-benncXZbMTy77d7S3IV-H4dFQ)
 
 ### 3.3.3 Modificar Categorías
 
