@@ -18,7 +18,7 @@ Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplica
 
 La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
-![Imagen del menú Principal](https://drive.google.com/file/d/190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY/view?usp=sharing)
+<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
 
 - Empleado: Esta opción permite acceder como administrador
 - Cliente: Esta opción permite acceder como Cliente
