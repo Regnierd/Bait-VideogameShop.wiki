@@ -1,10 +1,4 @@
-# **MANUAL DE INSTALACIÓN**
-
-## Proyecto final de curso
-
 # **Bait-VideogameShop**
-
-### **Jonay Hernandez Izquierdo - Javier Lima Pérez**
 
 # 1.  **Introducción**
 
