@@ -6,26 +6,6 @@
 
 ### **Jonay Hernandez Izquierdo - Javier Lima Pérez**
 
-### <u>**Índice:**</u>
-
-
-- [Bait-VideogameShop](#_t8lviax5t9hm)
-
-- [Introducción](#_bc37bsqgzo0o)
-
-- [Instalación y ejecución de la aplicación](#_rvk611pd1l9n)
-
-  - [Requerimientos de la aplicación](#_jw21uw89s5jw)
-
-  - [Instalación](#_s0u2ub9wbb31)
-
-  - [Ejecución](#_hkixf3if4fa8)
-
-- [Recomendaciones generales de la aplicación ante situaciones anormales](#_enh7avkb3ode)	
-
-
-
-
 # 1.  **Introducción**
 
 El objetivo presente de este documento es servir de guía para la instalación de la aplicación.
