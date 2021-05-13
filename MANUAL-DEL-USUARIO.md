@@ -18,7 +18,7 @@ Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplica
 
 La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
-<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY" style="width: 650px; max-width: 100%; height: auto" title="Imagen Menu Principal" />
+![Imagen menu principal](https://drive.google.com/uc?export=view&id=190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY)
 
 - Empleado: Esta opción permite acceder como administrador
 - Cliente: Esta opción permite acceder como Cliente
@@ -60,7 +60,7 @@ Esta opción permite acceder al sistema para ver y consultar los productos que d
 
 En el menú de buscar productos se dispondrán de las siguientes opciones:
 
-![]()
+![Imagen buscar producto](https://drive.google.com/uc?export=view&id=1PkXRR-sh9nhJ6HVTv0VEcJhAQzKXTH-w)
 
 - Buscar producto por nombre: En esta opción podrás añadir una palabra que buscara si la contiene algún producto, y te mostrar los resultado.
 - Buscar producto por categoria: en esta opción tendrás que añadir la categoría del producto para ver todos los productos relacionados.
@@ -71,7 +71,8 @@ En el menú de buscar productos se dispondrán de las siguientes opciones:
 
 En esta pantalla contendrá todas las opciones que puede realizar el cliente registrado dentro de la aplicación.
 
-![]()
+![Imagen menu opciones Cliente](https://drive.google.com/uc?export=view&id=1BK_z8qQqavrkBZrutQDmYu78FLPlMOXJ)
+
 
 - Añadir saldo: esta opción te pedirá una cantidad que se añadir a tu monedero par seguir comprando en la aplicación
 - Realizar pedido: esta opción te permitirá realizar un pedido, introduciendo el id del producto a comprar y la cantidad que quieres pedir de ese producto
@@ -92,43 +93,48 @@ Si estas no da errores se accederá al menú de opciones del administrador
 
 En esta pantallas se podrán ver los campos que el administrador puede insertar, modificar, eliminar y buscar.
 
-![]()
+![Imagen menú opciones Admin](https://drive.google.com/uc?export=view&id=1R1F9wbMaHzEB_mCp1l8qVq-fLQX5JYB8)
 
 ### 3.3.1 Modificar Clientes
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar clientes. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![]()
+![Imagen menú CRUD Cliente](https://drive.google.com/uc?export=view&id=1qYbhht-6vRNqW5tNp75ccuHCxfyq8JXM)
+
 
 ### 3.3.2 Modificar Productos
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar productos. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![]()
+![Imagen menú CRUD Productos](https://drive.google.com/uc?export=view&id=1qYbhht-6vRNqW5tNp75ccuHCxfyq8JXM)
 
 ### 3.3.3 Modificar Categorías
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar categorías. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![]()
+![Imagen menú CRUD Categoria](https://drive.google.com/uc?export=view&id=1iEzLykcr8u0UKAdYTmHyzmCGJXmi23uy)
+
 
 ### 3.3.4 Modificar marcas
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar marcas. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![]()
+![Imagen menú CRUD marcas](https://drive.google.com/uc?export=view&id=1IHxJ7j-nF8k1Fl7ky9v06HQbXnVew4XU)
+
 
 ### 3.3.5 Modificar Pedidos
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar pedidos. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![]()
+![Imagen menú CRUD pedidos](https://drive.google.com/uc?export=view&id=12OiGXTAEvLSbZS2Z3dq7w4IYTq4_Yc3f)
+
 
 ### 3.3.6 Modificar Administradores
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar administradores. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![]()
+![Imagen menú CRUD administradores](https://drive.google.com/uc?export=view&id=1HmzdI5mXhSIEKqUL_RmmtirQCeiOXuXY)
+
 
 ---
 
