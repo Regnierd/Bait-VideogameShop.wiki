@@ -1,12 +1,9 @@
 # INTRODUCCION
 ***
+## Bait-VideoGameShop
 Bait, será un programa orientado a una tienda online dedicado a videojuegos, merchandising, consolas y periféricos.
 
 ## ¿Por qué usar Bait?
-
-
-
-## Ventajas
 * El cliente podrá ver todos los productos que tenga la tienda, pero tendrá que crearse una cuenta para poder comprar y hacer pedidos. Por otro lado,
 en todo momento el usuario podrá saber cómo está el estado de su pedido.
 
