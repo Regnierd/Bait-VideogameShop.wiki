@@ -66,7 +66,9 @@ En el menú de buscar productos se dispondrán de las siguientes opciones:
 - Buscar producto por categoria: en esta opción tendrás que añadir la categoría del producto para ver todos los productos relacionados.
 - Buscar producto por marca: en esta opción tendrás que añadir la marca para buscar todos los productos relacionados.
 - Salir: sale al menú anterior
-<div id='id1 />
+
+<div id='id1' />
+
 ### 3.2.4 Pantalla de opciones del Cliente.
 
 En esta pantalla contendrá todas las opciones que puede realizar el cliente registrado dentro de la aplicación.
