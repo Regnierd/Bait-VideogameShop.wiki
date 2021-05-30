@@ -1,6 +1,6 @@
 ***
 ## Diagrama de Entidad-Relación
-![Diagrama entidad relacion](https://drive.google.com/uc?export=view&id=1HVKTvfK5wRHzPqNYd2dm8Qwf3UiiQXmC)
+![Diagrama entidad relacion](https://drive.google.com/uc?export=view&id=1H4JSuc55WpQ1y27lX79hxBZJ_5omxGDQ)
 ## Diagrama de Entidad-Relación con tablas
-![Diagrama entidad relacion](https://drive.google.com/uc?export=view&id=1nTxrTYSTEiDAzS3rkGS1X4Vt3F4Xk1Te)
+![Diagrama entidad relacion](https://drive.google.com/uc?export=view&id=1f57jcHZCgV9CAwPpIMbz4FRg3VljpT2q)
 
