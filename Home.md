@@ -1,6 +1,14 @@
 # INTRODUCCION
 ***
 ![logo](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/logotipoBait.png)
+
+## Indice
+* <a href="https://github.com/Regnierd/Bait-VideogameShop/wiki/MANUAL-DE-INSTALACION">Manual de instalación</a>
+* <a href="https://github.com/Regnierd/Bait-VideogameShop/wiki/MANUAL-DEL-USUARIO">Manual de usuario</a>
+* <a href="https://github.com/regnierd/Bait-VideogameShop/wiki/Diagrama-de-clases">Diagrama de clase</a>
+* <a href="https://github.com/regnierd/Bait-VideogameShop/wiki/Diagrama-caso-de-uso">Diagrama de caso de usos</a>
+* <a href="https://github.com/regnierd/Bait-VideogameShop/wiki/Diagrama-de-Entidad-Relaci%C3%B3n">Diagrama de Entidad-Relación</a>
+
 ## Bait-VideoGameShop
 Bait, es una aplicación dedicada a la gestión de una tienda online orientada al ámbito gamer.  
 Dónde se podrá llevar acabo la venta de diferentes productos, como videojuegos, consolas, pc,  
