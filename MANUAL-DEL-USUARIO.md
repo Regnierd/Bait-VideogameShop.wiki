@@ -1,4 +1,5 @@
 ![Imagen Manual Usuario](https://drive.google.com/uc?export=view&id=1TIZoEOsknFT4bVA5XmFG2g2FoSg-AdX4)
+
 ## 1. Introducción
 
 Este manual le permitirá aprender a utilizar las funcionalidades básicas de Bait Videogame Shop.  
