@@ -20,12 +20,14 @@ Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplica
 - <a href="#registro">Registrarse</a>
 - <a href="#login">Iniciar Sesión</a>
 - <a href="#buscar">Acceder sin cuenta</a>
-- <a href="#buscar">Acceder sin cuenta</a>
-- <a href="#buscar">Acceder sin cuenta</a>
-- <a href="#buscar">Acceder sin cuenta</a>
-- <a href="#buscar">Acceder sin cuenta</a>
-- <a href="#buscar">Acceder sin cuenta</a>
-- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#opcionesCliente">Pantalla de las opciones del Cliente</a>
+- <a href="#principalAdmin">Pantalla Administrador</a>
+- <a href="#modClientes">Modificar Clientes</a>
+- <a href="#modProductos">Modificar Productos</a>
+- <a href="#modCategorias">Modificar Categorias</a>
+- <a href="#modMarca">Modificar Marcas</a>
+- <a href="#modPedidos">Modificar Pedidos</a>
+- <a href="#modEnvios">Modificar Envios</a>
 
 # 3. Manual de Opciones
 
@@ -84,7 +86,7 @@ En el menú de buscar productos se dispondrán de las siguientes opciones:
 
 <div id='id1' />
 
-### 3.2.4 Pantalla de opciones del Cliente.
+### <a name="opcionesCliente">3.2.4 Pantalla de opciones del Cliente.</a>
 
 En esta pantalla contendrá todas las opciones que puede realizar el cliente registrado dentro de la aplicación.
 
@@ -99,7 +101,7 @@ En esta pantalla contendrá todas las opciones que puede realizar el cliente reg
 - Editar mis datos: te permite modificar tus datos personales
 - Salir: sale a la pantalla anterior
 
-## 3.3 Pantalla de administrador
+## <a name="principalAdmin">3.3 Pantalla de administrador</a>
 
 Al seleccionar la opción de empleado en la pantalla inicial. Se pedirá:
 
@@ -112,41 +114,41 @@ En esta pantallas se podrán ver los campos que el administrador puede insertar,
 
 ![Imagen menú opciones Admin](https://drive.google.com/uc?export=view&id=1R1F9wbMaHzEB_mCp1l8qVq-fLQX5JYB8)
 
-### 3.3.1 Modificar Clientes
+### <a name="modClientes">3.3.1 Modificar Clientes</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar clientes. Aparte de la opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD Cliente](https://drive.google.com/uc?export=view&id=1qYbhht-6vRNqW5tNp75ccuHCxfyq8JXM)
 
 
-### 3.3.2 Modificar Productos
+### <a name="modProductos">3.3.2 Modificar Productos</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar productos. Aparte de la opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD Productos](https://drive.google.com/uc?export=view&id=1OEM1V_-benncXZbMTy77d7S3IV-H4dFQ)
 
-### 3.3.3 Modificar Categorías
+### <a name="modCategorias">3.3.3 Modificar Categorías</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar categorías. Aparte de la opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD Categoria](https://drive.google.com/uc?export=view&id=1iEzLykcr8u0UKAdYTmHyzmCGJXmi23uy)
 
 
-### 3.3.4 Modificar marcas
+### <a name="modMarcas">3.3.4 Modificar marcas</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar marcas. Aparte de la opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD marcas](https://drive.google.com/uc?export=view&id=1IHxJ7j-nF8k1Fl7ky9v06HQbXnVew4XU)
 
 
-### 3.3.5 Modificar Pedidos
+### <a name="modPedidos">3.3.5 Modificar Pedidos</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar pedidos. Aparte de la opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD pedidos](https://drive.google.com/uc?export=view&id=12OiGXTAEvLSbZS2Z3dq7w4IYTq4_Yc3f)
 
 
-### 3.3.6 Modificar Administradores
+### <a name="modAdmin">3.3.6 Modificar Administradores</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar administradores. Aparte de la opciones de salir que te devolverá al menú anterior.
 
