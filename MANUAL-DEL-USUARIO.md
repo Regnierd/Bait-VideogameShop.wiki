@@ -1,4 +1,4 @@
-![Imagen Manual Usuario](https://drive.google.com/uc?export=view&id=1TIZoEOsknFT4bVA5XmFG2g2FoSg-AdX4)
+![Imagen Manual Usuario](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/manulUsuario.jpg)
 
 ## 1. Introducción
 
