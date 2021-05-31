@@ -172,8 +172,3 @@ se crean automáticamente. Aparte de la opciones de salir que te devolverá al m
 
 ![Imagen menú CRUD administradores](https://drive.google.com/uc?export=view&id=1Til_3THYVHYZTq3kod7-hZGTP06lLFRH)
 ---
-
-
-
-
-
