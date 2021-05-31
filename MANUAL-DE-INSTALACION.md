@@ -1,4 +1,4 @@
-# **Bait-VideogameShop**
+<img src="https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/manulInstalacion.jpg" width="650">
 
 # 1.  **Introducción**
 
