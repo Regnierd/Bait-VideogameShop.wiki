@@ -37,7 +37,7 @@ Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplica
 
 La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
-![Imagen menu principal](https://drive.google.com/uc?export=view&id=1QaSQ7ETlh2zFbbJ7kxWrcagSdcNg0lgA)
+![Imagen menu principal](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuPrincipal.PNG)
 
 - Empleado: Esta opción permite acceder como administrador
 - Cliente: Esta opción permite acceder como Cliente
@@ -48,7 +48,7 @@ La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 La siguiente pantalla consta del registro del cliente, login si ya dispone de cuenta y acceder sin  
 cuenta. La ultima opciones "Salir" vuelve al menú anterior.
 
-![Imagen menu cliente](https://drive.google.com/uc?export=view&id=1XZXIWtuDjWgxZArmKZtlfZMcCUJQIaKa)
+![Imagen menu cliente](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuUsuario.PNG)
 
 ### <a name="resgistro"> 3.2.1 Registrarse</a>
 
@@ -84,7 +84,7 @@ vía solo se pueden ver y buscar productos, solo se podrá comprar productos si 
 
 En el menú de buscar productos se dispondrán de las siguientes opciones:
 
-![Imagen buscar producto](https://drive.google.com/uc?export=view&id=1u9IJZHQgswxy_V17uKtvh6OShjXyysVl)
+![Imagen buscar producto](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/buscarCliente.PNG)
 
 - Buscar producto por nombre: En esta opción podrás añadir una palabra que buscara si la contiene algún  
  producto, y te mostrar los resultado.
@@ -101,7 +101,7 @@ todos los productos relacionados.
 
 En esta pantalla contendrá todas las opciones que puede realizar el cliente registrado dentro de la aplicación.
 
-![Imagen menu opciones Cliente](https://drive.google.com/uc?export=view&id=1KAo4cJ1WXUNkfMg8JKERLP072e1p8xpO)
+![Imagen menu opciones Cliente](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuOpcionesCliente.PNG)
 
 
 - Añadir saldo: esta opción te pedirá una cantidad que se añadir a tu monedero par seguir comprando en   
@@ -124,14 +124,14 @@ Al seleccionar la opción de Administrador en la pantalla principal. Se pedirá:
 
 Si las credenciales estan correctas se accederá al menú de opciones del administrador
 
-![Imagen menú opciones Admin](https://drive.google.com/uc?export=view&id=1ZcRIdQzTSPFF23sa9QHZ46utUxGNk0vk)
+![Imagen menú opciones Admin](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/opcionesAdmin.PNG)
 
 ### <a name="modClientes">3.3.1 Modificar Clientes</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar clientes. Aparte de la  
 opciones de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD Cliente](https://drive.google.com/uc?export=view&id=1qYbhht-6vRNqW5tNp75ccuHCxfyq8JXM)
+![Imagen menú CRUD Cliente](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuCRUDCliente-Bait.PNG)
 
 
 ### <a name="modProductos">3.3.2 Modificar Productos</a>
@@ -139,14 +139,14 @@ opciones de salir que te devolverá al menú anterior.
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar productos. Aparte de la  
 opciones de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD Productos](https://drive.google.com/uc?export=view&id=1OEM1V_-benncXZbMTy77d7S3IV-H4dFQ)
+![Imagen menú CRUD Productos](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuCRUDProducto-Bait.PNG)
 
 ### <a name="modCategorias">3.3.3 Modificar Categorías</a>
 
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar categorías. Aparte de la  
 opciones de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD Categoria](https://drive.google.com/uc?export=view&id=1iEzLykcr8u0UKAdYTmHyzmCGJXmi23uy)
+![Imagen menú CRUD Categoria](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuCRUDCategoria-Bait.PNG)
 
 
 ### <a name="modMarcas">3.3.4 Modificar marcas</a>
@@ -154,7 +154,7 @@ opciones de salir que te devolverá al menú anterior.
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar marcas. Aparte de la opciones  
 de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD marcas](https://drive.google.com/uc?export=view&id=1IHxJ7j-nF8k1Fl7ky9v06HQbXnVew4XU)
+![Imagen menú CRUD marcas](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuCRUDMarca-Bait.PNG)
 
 
 ### <a name="modPedidos">3.3.5 Modificar Pedidos</a>
@@ -162,7 +162,7 @@ de salir que te devolverá al menú anterior.
 En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar pedidos. Aparte de la opciones  
 de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD pedidos](https://drive.google.com/uc?export=view&id=12OiGXTAEvLSbZS2Z3dq7w4IYTq4_Yc3f)
+![Imagen menú CRUD pedidos](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/MenuCRUDpEDIDO-Bait.PNG)
 
 
 ### <a name="modEnvios">3.3.6 Modificar Envios</a>
@@ -170,5 +170,5 @@ de salir que te devolverá al menú anterior.
 En esta opciones tendrás las opciones de eliminar, modificar o buscar envios. No podrá insertar ya que los envios  
 se crean automáticamente. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD administradores](https://drive.google.com/uc?export=view&id=1Til_3THYVHYZTq3kod7-hZGTP06lLFRH)
+![Imagen menú CRUD administradores](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/OpcionesEnvios.PNG)
 ---
