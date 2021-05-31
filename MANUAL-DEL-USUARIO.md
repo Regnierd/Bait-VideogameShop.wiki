@@ -1,20 +1,35 @@
-# 1. Introducción
+## 1. Introducción
 
-Este manual le permitirá aprender a utilizar las funcionalidades básicas de Bait Videogame Shop. Establece los pasos específicos para el uso de un usuario como de un administrador.
+Este manual le permitirá aprender a utilizar las funcionalidades básicas de Bait Videogame Shop.  
+Establece los pasos específicos para el uso de un usuario como de un administrador.  
 
-Bait es una aplicación que implementa una tienda online de videojuegos donde los clientes pueden registrar y comprar productos. La aplicación también permite acceder como administrador para administrar las información, actualizar campos ...
-
----
-
-# 2. Objetivos
-
-Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplicación.
+Bait es una aplicación que implementa una tienda online de videojuegos donde los clientes pueden  
+registrar y comprar productos. La aplicación también permite acceder como administrador para  
+administrar las información, actualizar campos ...
 
 ---
+
+## 2. Objetivos
+
+Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplicación paso a paso.
+
+---
+## Indice
+- <a href="#principal">Pantalla inicial</a>
+- <a href="#cliente">Pantalla Cliente.</a>
+- <a href="#registro">Registrarse</a>
+- <a href="#login">Iniciar Sesión</a>
+- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#buscar">Acceder sin cuenta</a>
+- <a href="#buscar">Acceder sin cuenta</a>
 
 # 3. Manual de Opciones
 
-## 3.1 Pantalla inicial
+## <a name="principal">3.1 Pantalla inicial</a>
 
 La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
@@ -24,13 +39,13 @@ La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 - Cliente: Esta opción permite acceder como Cliente
 - Salir: Esta opción cierra el programa
 
-## 3.2 Pantalla Cliente
+## <a name="cliente">3.2 Pantalla Cliente</a>
 
 La siguiente pantalla consta del registro del cliente, login si ya dispone de cuenta y acceder sin cuenta. La ultima opciones "Salir" vuelve al menú anterior.
 
 ![Imagen menu cliente](https://drive.google.com/uc?export=view&id=11u9OHPTsQqDgLev_fQc-r6EAMIHzpKF2)
 
-### 3.2.1 Registrarse
+### <a name="resgistro"> 3.2.1 Registrarse</a>
 
 En esta opción se pedirán los siguientes datos para realizar el registro. En caso de error en alguno de los campos provocara un error al registrar el usuario y volverás a la "Pantalla del cliente".
 
@@ -50,11 +65,11 @@ Datos que se pedirán en el registro:
 
 Tras añadir estos campos se accederá directamente a la "3.3 Pantalla de opciones del cliente" , al salir de este menú deberá seleccionar la opción "3.2.2 Iniciar sesión" e introducir su nombre de usuario y contraseña
 
-### 3.2.2 Iniciar Sesión
+### <a name="login">3.2.2 Iniciar Sesión</a>
 
 En esta opción se pedirá el nombre de usuario y la contraseña para acceder como cliente, que te llevara a la [3.2.4 Pantalla de opciones del Cliente](#id1). En caso de error fallara el inicio de sesión y se volverá al menú anterior.
 
-### 3.2.3 Acceder sin cuenta
+### <a name="buscar">3.2.3 Acceder sin cuenta</a>
 
 Esta opción permite acceder al sistema para ver y consultar los productos que dispone la tienda. Por esta vía solo se pueden ver y buscar productos, solo se podrá comprar productos si dispones de cuenta.
 
