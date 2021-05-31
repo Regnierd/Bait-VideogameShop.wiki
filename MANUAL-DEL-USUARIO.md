@@ -1,3 +1,4 @@
+![Imagen Manual Usuario](https://drive.google.com/uc?export=view&id=1TIZoEOsknFT4bVA5XmFG2g2FoSg-AdX4)
 ## 1. Introducción
 
 Este manual le permitirá aprender a utilizar las funcionalidades básicas de Bait Videogame Shop.  
@@ -35,7 +36,7 @@ Se pretende mostrar de una manera clara y concisa el funcionamiento de la aplica
 
 La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
-![Imagen menu principal](https://drive.google.com/uc?export=view&id=190C-Lr-MsDLopBuzyGKpCocbOlbCEgXY)
+![Imagen menu principal](https://drive.google.com/uc?export=view&id=1QaSQ7ETlh2zFbbJ7kxWrcagSdcNg0lgA)
 
 - Empleado: Esta opción permite acceder como administrador
 - Cliente: Esta opción permite acceder como Cliente
@@ -43,13 +44,15 @@ La pantalla de inicio de la aplicación muestra un menú con tres opciones:
 
 ## <a name="cliente">3.2 Pantalla Cliente</a>
 
-La siguiente pantalla consta del registro del cliente, login si ya dispone de cuenta y acceder sin cuenta. La ultima opciones "Salir" vuelve al menú anterior.
+La siguiente pantalla consta del registro del cliente, login si ya dispone de cuenta y acceder sin  
+cuenta. La ultima opciones "Salir" vuelve al menú anterior.
 
-![Imagen menu cliente](https://drive.google.com/uc?export=view&id=11u9OHPTsQqDgLev_fQc-r6EAMIHzpKF2)
+![Imagen menu cliente](https://drive.google.com/uc?export=view&id=1XZXIWtuDjWgxZArmKZtlfZMcCUJQIaKa)
 
 ### <a name="resgistro"> 3.2.1 Registrarse</a>
 
-En esta opción se pedirán los siguientes datos para realizar el registro. En caso de error en alguno de los campos provocara un error al registrar el usuario y volverás a la "Pantalla del cliente".
+En esta opción se pedirán los siguientes datos para realizar el registro. En caso de error en alguno  
+de los campos provocara un error al registrar el usuario y volverás a la "Pantalla del cliente".
 
 Datos que se pedirán en el registro:
 
@@ -65,23 +68,30 @@ Datos que se pedirán en el registro:
 - nombre de usuario: nombre de usuario para acceder a la aplicación
 - contraseña: contraseña par acceder a la aplicación
 
-Tras añadir estos campos se accederá directamente a la "3.3 Pantalla de opciones del cliente" , al salir de este menú deberá seleccionar la opción "3.2.2 Iniciar sesión" e introducir su nombre de usuario y contraseña
+Tras añadir estos campos se accederá directamente a la <a href="opcionesCliente">3.3 Pantalla de opciones del cliente</a>.
 
 ### <a name="login">3.2.2 Iniciar Sesión</a>
 
-En esta opción se pedirá el nombre de usuario y la contraseña para acceder como cliente, que te llevara a la [3.2.4 Pantalla de opciones del Cliente](#id1). En caso de error fallara el inicio de sesión y se volverá al menú anterior.
+En esta opción se pedirá el nombre de usuario y la contraseña para acceder como cliente, que te llevará  
+a la <a href="#opcionesCliente">3.2.4 Pantalla de opciones del Cliente.</a> En caso de error fallará el  
+inicio de sesión y se volverá al menú anterior.
 
 ### <a name="buscar">3.2.3 Acceder sin cuenta</a>
 
-Esta opción permite acceder al sistema para ver y consultar los productos que dispone la tienda. Por esta vía solo se pueden ver y buscar productos, solo se podrá comprar productos si dispones de cuenta.
+Esta opción permite acceder al sistema para ver y consultar los productos que dispone la tienda. Por esta  
+vía solo se pueden ver y buscar productos, solo se podrá comprar productos si dispones de cuenta.
 
 En el menú de buscar productos se dispondrán de las siguientes opciones:
 
-![Imagen buscar producto](https://drive.google.com/uc?export=view&id=1PkXRR-sh9nhJ6HVTv0VEcJhAQzKXTH-w)
+![Imagen buscar producto](https://drive.google.com/uc?export=view&id=1u9IJZHQgswxy_V17uKtvh6OShjXyysVl)
 
-- Buscar producto por nombre: En esta opción podrás añadir una palabra que buscara si la contiene algún producto, y te mostrar los resultado.
-- Buscar producto por categoria: en esta opción tendrás que añadir la categoría del producto para ver todos los productos relacionados.
-- Buscar producto por marca: en esta opción tendrás que añadir la marca para buscar todos los productos relacionados.
+- Buscar producto por nombre: En esta opción podrás añadir una palabra que buscara si la contiene algún  
+ producto, y te mostrar los resultado.
+- Buscar producto por categoria: en esta opción tendrás que añadir la categoría del producto para ver  
+todos los productos relacionados.
+- Buscar producto por marca: en esta opción tendrás que añadir la marca para buscar todos los productos  
+ relacionados.
+- Listar todos: en esta opción se listarán todos los productos de la tienda.
 - Salir: sale al menú anterior
 
 <div id='id1' />
@@ -90,72 +100,78 @@ En el menú de buscar productos se dispondrán de las siguientes opciones:
 
 En esta pantalla contendrá todas las opciones que puede realizar el cliente registrado dentro de la aplicación.
 
-![Imagen menu opciones Cliente](https://drive.google.com/uc?export=view&id=1BK_z8qQqavrkBZrutQDmYu78FLPlMOXJ)
+![Imagen menu opciones Cliente](https://drive.google.com/uc?export=view&id=1KAo4cJ1WXUNkfMg8JKERLP072e1p8xpO)
 
 
-- Añadir saldo: esta opción te pedirá una cantidad que se añadir a tu monedero par seguir comprando en la aplicación
-- Realizar pedido: esta opción te permitirá realizar un pedido, introduciendo el id del producto a comprar y la cantidad que quieres pedir de ese producto
+- Añadir saldo: esta opción te pedirá una cantidad que se añadir a tu monedero par seguir comprando en   
+la aplicación
+- Realizar pedido: esta opción te permitirá realizar un pedido, introduciendo el id del producto a comprar  
+y la cantidad que quieres pedir de ese producto
 - Buscar productos: te llevara al menú del producto donde podrás ver y buscar los productos que dispone la tienda
 - Ver pedidos: lista los pedidos que has realizado
-- Ver compras: lista la compras que has realizado
+- Ver envios: lista la envios que has realizado
+- Ver mis datos: se mostrará todos los datos del usuario actual
 - Editar mis datos: te permite modificar tus datos personales
 - Salir: sale a la pantalla anterior
 
 ## <a name="principalAdmin">3.3 Pantalla de administrador</a>
 
-Al seleccionar la opción de empleado en la pantalla inicial. Se pedirá:
+Al seleccionar la opción de Administrador en la pantalla principal. Se pedirá:
 
 - nombre de acceso: el nombre de acceso de un administrador
 - contraseña: la contraseña para acceder
 
-Si estas no da errores se accederá al menú de opciones del administrador
+Si las credenciales estan correctas se accederá al menú de opciones del administrador
 
-En esta pantallas se podrán ver los campos que el administrador puede insertar, modificar, eliminar y buscar.
-
-![Imagen menú opciones Admin](https://drive.google.com/uc?export=view&id=1R1F9wbMaHzEB_mCp1l8qVq-fLQX5JYB8)
+![Imagen menú opciones Admin](https://drive.google.com/uc?export=view&id=1ZcRIdQzTSPFF23sa9QHZ46utUxGNk0vk)
 
 ### <a name="modClientes">3.3.1 Modificar Clientes</a>
 
-En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar clientes. Aparte de la opciones de salir que te devolverá al menú anterior.
+En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar clientes. Aparte de la  
+opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD Cliente](https://drive.google.com/uc?export=view&id=1qYbhht-6vRNqW5tNp75ccuHCxfyq8JXM)
 
 
 ### <a name="modProductos">3.3.2 Modificar Productos</a>
 
-En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar productos. Aparte de la opciones de salir que te devolverá al menú anterior.
+En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar productos. Aparte de la  
+opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD Productos](https://drive.google.com/uc?export=view&id=1OEM1V_-benncXZbMTy77d7S3IV-H4dFQ)
 
 ### <a name="modCategorias">3.3.3 Modificar Categorías</a>
 
-En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar categorías. Aparte de la opciones de salir que te devolverá al menú anterior.
+En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar categorías. Aparte de la  
+opciones de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD Categoria](https://drive.google.com/uc?export=view&id=1iEzLykcr8u0UKAdYTmHyzmCGJXmi23uy)
 
 
 ### <a name="modMarcas">3.3.4 Modificar marcas</a>
 
-En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar marcas. Aparte de la opciones de salir que te devolverá al menú anterior.
+En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar marcas. Aparte de la opciones  
+de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD marcas](https://drive.google.com/uc?export=view&id=1IHxJ7j-nF8k1Fl7ky9v06HQbXnVew4XU)
 
 
 ### <a name="modPedidos">3.3.5 Modificar Pedidos</a>
 
-En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar pedidos. Aparte de la opciones de salir que te devolverá al menú anterior.
+En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar pedidos. Aparte de la opciones  
+de salir que te devolverá al menú anterior.
 
 ![Imagen menú CRUD pedidos](https://drive.google.com/uc?export=view&id=12OiGXTAEvLSbZS2Z3dq7w4IYTq4_Yc3f)
 
 
-### <a name="modAdmin">3.3.6 Modificar Administradores</a>
+### <a name="modEnvios">3.3.6 Modificar Envios</a>
 
-En esta opciones tendrás las opciones de insertar, eliminar, modificar o buscar administradores. Aparte de la opciones de salir que te devolverá al menú anterior.
+En esta opciones tendrás las opciones de eliminar, modificar o buscar envios. No podrá insertar ya que los envios  
+se crean automáticamente. Aparte de la opciones de salir que te devolverá al menú anterior.
 
-![Imagen menú CRUD administradores](https://drive.google.com/uc?export=view&id=1HmzdI5mXhSIEKqUL_RmmtirQCeiOXuXY)
-
-
+![Imagen menú CRUD administradores](https://drive.google.com/uc?export=view&id=1Til_3THYVHYZTq3kod7-hZGTP06lLFRH)
 ---
+
 
 
 
