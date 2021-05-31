@@ -1,6 +1,6 @@
 # INTRODUCCION
 ***
-![logo](https://drive.google.com/uc?export=view&id=1i8k7-ILr9Bk-SHBkQL-ROnOemP4mjLQx)
+![logo](https://github.com/Regnierd/Bait-VideogameShop/blob/master/img/logotipoBait.png)
 ## Bait-VideoGameShop
 Bait, es una aplicación dedicada a la gestión de una tienda online orientada al ámbito gamer.  
 Dónde se podrá llevar acabo la venta de diferentes productos, como videojuegos, consolas, pc,  
